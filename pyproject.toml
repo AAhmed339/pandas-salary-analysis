@@ -1,0 +1,11 @@
+[project]
+name = "salary-analysis"
+version = "1.0.0"
+description = "Salary data cleaning, analysis and reporting with pandas"
+authors = [{ name = "Ahmed Aljabri" }]
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.2", "openpyxl>=3.1", "matplotlib>=3.8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
